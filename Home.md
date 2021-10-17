@@ -1,0 +1,5 @@
+* [1. Bevezetés](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/1.-Bevezetés)
+* [2. Követelmények](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/2.-Követelmények)
+* [3. Threat assessment](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/3.-Threat-assessment)
+* [4. Architektúra tervek](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/4.-Architektúra-tervek)
+* [5. Tesztelési tervek](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/5.-Tesztelési-tervek)
