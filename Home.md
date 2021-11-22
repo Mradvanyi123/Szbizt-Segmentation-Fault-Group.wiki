@@ -3,3 +3,4 @@
 * [3. Threat assessment](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/3.-Threat-assessment)
 * [4. Architektúra tervek](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/4.-Architektúra-tervek)
 * [5. Tesztelési tervek](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/5.-Tesztelési-tervek)
+* [6. Dokumentáció](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/6.-Dokument%C3%A1ci%C3%B3)
