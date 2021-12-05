@@ -1,6 +1,6 @@
-* [1. Bevezetés](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/1.-Bevezetés)
-* [2. Követelmények](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/2.-Követelmények)
-* [3. Threat assessment](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/3.-Threat-assessment)
-* [4. Architektúra tervek](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/4.-Architektúra-tervek)
-* [5. Tesztelési tervek](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/5.-Tesztelési-tervek)
-* [6. Dokumentáció](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/6.-Dokument%C3%A1ci%C3%B3)
+* [1. Bevezetés](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/1.-Bevezetés) _(HF1)_
+* [2. Követelmények](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/2.-Követelmények) _(HF1)_
+* [3. Threat assessment](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/3.-Threat-assessment) _(HF1)_
+* [4. Architektúra tervek](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/4.-Architektúra-tervek) _(HF1)_
+* [5. Tesztelési tervek](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/5.-Tesztelési-tervek) _(HF1)_
+* [6. Dokumentáció](https://github.com/Mradvanyi123/Szbizt-Segmentation-Fault-Group/wiki/6.-Dokument%C3%A1ci%C3%B3) _(HF3)_
